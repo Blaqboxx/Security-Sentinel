@@ -1,0 +1,12 @@
+{
+  "name": "sentinel-security",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "src/sentinel.js",
+  "scripts": {
+    "start": "node src/sentinel.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
